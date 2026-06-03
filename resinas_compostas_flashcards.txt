@@ -1,0 +1,100 @@
+Frente: Qual a principal função do TEGDMA na matriz orgânica das resinas compostas?	Verso: Reduzir a viscosidade da mistura de monômeros, facilitando a manipulação (mas pode aumentar a contração de polimerização).
+Frente: Qual a função do silano na resina composta?	Verso: Unir quimicamente as partículas de carga à matriz orgânica.
+Frente: Qual a principal desvantagem das resinas compostas em grandes restaurações posteriores?	Verso: Menor resistência à fratura em comparação com cerâmicas.
+Frente: Qual a função da Canforoquinona na resina composta?	Verso: Iniciar a polimerização da resina ao ser ativada pela luz azul.
+Frente: Para que são indicadas as resinas Flow?	Verso: Áreas de difícil acesso, selamento de fóssulas e fissuras.
+Frente: Qual a característica principal das resinas microparticuladas?	Verso: Excelente polimento e lisura superficial (baixa resistência mecânica).
+Frente: Qual a dimensão da cor mais importante na Odontologia?	Verso: Valor (luminosidade/brilho).
+Frente: O que inclui um sistema de 3 opacidades?	Verso: Resinas de Esmalte, Dentina e Corpo.
+Frente: Qual objetivo NÃO é do acabamento e polimento?	Verso: Aumentar a adesão da resina à estrutura dental.
+Frente: Em que etapa se cria macro e microtexturas em dentes anteriores?	Verso: Textura e pré-polimento.
+Frente: Qual monômero confere alta viscosidade à matriz orgânica?	Verso: Bis-GMA.
+Frente: Qual a característica principal das resinas nanoparticuladas/nanohíbridas?	Verso: Excelente polimento e manutenção de brilho a longo prazo.
+Frente: O que o Croma representa na avaliação da cor?	Verso: O grau de saturação ou intensidade da cor.
+Frente: Qual instrumental é ideal para superfícies interproximais?	Verso: Lixas interproximais.
+Frente: Para que serve a avaliação das inclinações médio-distais e cérvico-incisais em anteriores?	Verso: Garantir a harmonia estética e o perfil de emergência.
+Frente: Qual componente inicia a polimerização com luz azul?	Verso: Fotoiniciador (ex: Canforoquinona).
+Frente: Qual a característica das resinas suprananométricas?	Verso: Partículas esféricas monodispersas, otimizando estética e brilho.
+Frente: Qual a principal contribuição da carga inorgânica?	Verso: Melhorar a resistência mecânica e reduzir a contração de polimerização.
+Frente: Como o Matiz é representado na escala VITA?	Verso: Por letras (A, B, C, D).
+Frente: Qual a principal vantagem da reparabilidade das resinas compostas?	Verso: Prolongar a vida útil da restauração sem substituição completa.
+Frente: Qual o maior desafio das resinas compostas que a carga inorgânica mitiga?	Verso: A contração de polimerização.
+Frente: Por que as resinas híbridas/microhíbridas são universais?	Verso: Equilibram estética e resistência mecânica por terem partículas de diferentes tamanhos.
+Frente: O que o Matiz representa na reprodução da cor?	Verso: O nome da cor propriamente dita (tonalidade).
+Frente: Para que servem borrachas abrasivas e espirais no acabamento?	Verso: Remover pequenas irregularidades e realizar o pré-polimento.
+Frente: Em um sistema de 2 opacidades, as resinas de Esmalte são geralmente?	Verso: Mais translúcidas que as resinas de Dentina.
+Frente: Qual objetivo do acabamento e polimento dificulta o acúmulo de placa?	Verso: Reduzir a rugosidade superficial.
+Frente: No mnemônico M.C.V., o 'V' refere-se a qual dimensão da cor?	Verso: Valor.
+Frente: Qual a principal vantagem das resinas compostas na preservação dental?	Verso: Permitem preparos cavitários conservadores.
+Frente: Por que o silano é fundamental para a integridade da restauração?	Verso: Garante a união química entre a matriz orgânica e a carga inorgânica.
+Frente: Qual tipo de resina é universal, equilibrando resistência e acabamento?	Verso: Híbridas e Microhíbridas.
+Frente: Qual a principal desvantagem do TEGDMA em altas concentrações?	Verso: Aumento da contração de polimerização.
+Frente: Por que as resinas compostas são biomateriais?	Verso: Interagem com sistemas biológicos para fins médicos ou odontológicos.
+Frente: Qual fator é crucial para a ativação da Canforoquinona?	Verso: Luz azul com comprimento de onda específico.
+Frente: Qual carga inorgânica aumenta a radiopacidade?	Verso: Vidros de Bário/Estrôncio.
+Frente: Qual a desvantagem das resinas microparticuladas?	Verso: Baixa resistência mecânica.
+Frente: O que o Matiz representa na dimensão da cor?	Verso: O nome da cor propriamente dita, ou seja, a tonalidade básica.
+Frente: Qual a primeira etapa do acabamento e polimento em dentes posteriores?	Verso: Ajuste inicial (anatomia oclusal, contatos e remoção de excessos).
+Frente: Qual monômero é usado como diluente para reduzir a viscosidade?	Verso: TEGDMA.
+Frente: As resinas Flow são caracterizadas por?	Verso: Alta fluidez e menor quantidade de carga.
+Frente: Qual dimensão da cor é mais importante para a percepção estética?	Verso: Valor.
+Frente: Qual a função da resina de "Corpo" em um sistema de 3 opacidades?	Verso: Criar transições suaves e profundidade de cor entre as camadas de esmalte e dentina.
+Frente: Quais instrumentais são usados para alto brilho no polimento final?	Verso: Discos de feltro e pastas diamantadas.
+Frente: No checklist para anteriores, o que a avaliação das "Formas" refere-se?	Verso: A forma individual do dente (quadrado, ovoide ou triangular).
+Frente: Qual a principal desvantagem das resinas compostas vs. cerâmicas em grandes restaurações posteriores?	Verso: Menor resistência à fratura.
+Frente: No mnemônico F.I.A., o 'I' refere-se a?	Verso: Inclinações.
+Frente: Qual componente une quimicamente carga e matriz orgânica?	Verso: Agente de União (Silano).
+Frente: Por que nanoparticuladas são vantajosas para estética?	Verso: Capacidade de manter o brilho e o polimento por um longo período.
+Frente: Qual a principal função dos monômeros na matriz orgânica?	Verso: Formar a rede polimérica após a polimerização.
+Frente: Para que são indicadas as resinas convencionais (média/alta viscosidade)?	Verso: Restaurações em dentes anteriores e posteriores, devido às suas melhores propriedades mecânicas.
+Frente: Qual a importância de reduzir a rugosidade superficial?	Verso: Dificultar o acúmulo de placa bacteriana e pigmentos.
+Frente: O mnemônico M.C.A. representa o quê?	Verso: Matriz Orgânica, Carga Inorgânica, Agente de União.
+Frente: Qual a principal vantagem das resinas compostas vs. amálgama em preparos cavitários?	Verso: Permitem preparos mais conservadores, baseados na remoção apenas do tecido cariado.
+Frente: Qual monômero confere maior flexibilidade e menor viscosidade que Bis-GMA?	Verso: UDMA.
+Frente: Por que microhíbridas são universais?	Verso: Combinam partículas de diferentes tamanhos, equilibrando estética e resistência.
+Frente: O que o Croma representa na seleção de cor?	Verso: A intensidade ou saturação da cor.
+Frente: Qual a principal razão para usar lixas interproximais?	Verso: Polir superfícies de contato entre os dentes.
+Frente: Para que serve a avaliação dos "Ângulos e Bordas" em anteriores?	Verso: Definir a curvatura das ameias incisais e o caráter das bordas para naturalidade.
+Frente: Qual a principal desvantagem das resinas compostas vs. cerâmicas em estabilidade de cor?	Verso: Maior suscetibilidade à pigmentação e alteração de cor.
+Frente: No mnemônico M.C.V., o 'M' refere-se a?	Verso: Matiz.
+Frente: Qual objetivo do acabamento e polimento contribui para a saúde periodontal?	Verso: Remover excessos de material que possam irritar a gengiva.
+Frente: Qual a principal característica das resinas suprananométricas?	Verso: Partículas esféricas monodispersas, otimizando ainda mais estética e brilho.
+Frente: Qual dos seguintes é um dos monômeros que compõem a matriz orgânica?	Verso: Bis-GMA.
+Frente: O que significa "preparos cavitários conservadores" com resinas compostas?	Verso: Apenas o tecido dental cariado ou comprometido é removido.
+Frente: Qual a função do fotoiniciador na resina composta?	Verso: Iniciar a reação de polimerização sob estímulo luminoso.
+Frente: Qual carga inorgânica é usada para aumentar a radiopacidade?	Verso: Vidros de bário/estrôncio.
+Frente: Por que resinas microparticuladas são menos indicadas para dentes posteriores com alto estresse?	Verso: Baixa resistência mecânica.
+Frente: O que o Matiz representa na dimensão da cor?	Verso: O nome da cor.
+Frente: O que a etapa de "Acabamento Inicial" em anteriores envolve?	Verso: O ajuste do volume e contorno da restauração.
+Frente: Qual monômero diluente pode aumentar a contração de polimerização?	Verso: TEGDMA.
+Frente: Qual a principal vantagem da reparabilidade das resinas compostas?	Verso: Prolonga a vida útil da restauração e preserva estrutura dental sadia.
+Frente: Qual componente atua como ponte química entre matriz orgânica e carga inorgânica?	Verso: Silano.
+Frente: Por que nanoparticuladas e nanohíbridas são amplamente utilizadas?	Verso: Combinação de excelente polimento, manutenção de brilho e boa resistência mecânica.
+Frente: O que o Valor representa na avaliação da cor?	Verso: A luminosidade ou brilho da cor.
+Frente: Qual objetivo do acabamento e polimento é restaurar a forma ideal do dente?	Verso: Corrigir a anatomia da restauração.
+Frente: No protocolo para dentes posteriores, a etapa de "Ajuste Anatômico e Refinamento" é realizada após qual etapa?	Verso: O ajuste inicial (anatomia oclusal, contatos e remoção de excessos).
+Frente: Qual dos seguintes é um dos componentes principais da matriz orgânica?	Verso: UDMA.
+Frente: Por que as resinas compostas permitem a preservação da estrutura dental sadia?	Verso: Sua capacidade de adesão à estrutura dental.
+Frente: Qual a principal função da carga inorgânica nas resinas compostas?	Verso: Aumentar a resistência mecânica e reduzir a contração de polimerização.
+Frente: Como o Croma é representado na escala VITA?	Verso: Por números (1, 2, 3, 4).
+Frente: Qual objetivo do acabamento e polimento visa dificultar o acúmulo de placa e pigmentos?	Verso: Reduzir a rugosidade superficial.
+Frente: Em anteriores, a etapa de "Textura e Pré-polimento" foca em quê?	Verso: Criar macro e microtexturas na superfície da resina.
+Frente: Qual monômero é usado como diluente na matriz orgânica?	Verso: TEGDMA.
+Frente: Para otimizar a durabilidade das resinas compostas, o que é fundamental?	Verso: Aplicar corretamente o sistema adesivo e realizar um bom acabamento e polimento.
+Frente: Qual a principal função do silano na interface entre matriz orgânica e carga inorgânica?	Verso: Promover a união química entre as duas fases.
+Frente: Por que resinas híbridas e microhíbridas são amplamente utilizadas?	Verso: Devido ao seu equilíbrio entre estética e resistência mecânica.
+Frente: O que o Valor representa na seleção de cor?	Verso: A luminosidade ou brilho da cor.
+Frente: Qual a principal função das borrachas abrasivas no acabamento e polimento?	Verso: Realizar o pré-polimento e remover pequenas irregularidades.
+Frente: No checklist para anteriores, a avaliação das "Inclinações" é importante para?	Verso: Garantir a harmonia estética e o perfil de emergência da restauração.
+Frente: Qual a principal desvantagem das resinas compostas em relação à sensibilidade pós-operatória vs. amálgama?	Verso: Maior suscetibilidade à sensibilidade pós-operatória devido à contração de polimerização.
+Frente: No mnemônico M.C.A., o 'A' refere-se a?	Verso: Agente de União.
+Frente: Qual a principal vantagem estética das resinas compostas vs. amálgama?	Verso: Capacidade de mimetizar a cor e translucidez do dente natural.
+Frente: Qual monômero confere alta viscosidade e boas propriedades mecânicas?	Verso: Bis-GMA.
+Frente: As resinas compostas nanoparticuladas são caracterizadas por?	Verso: Partículas em escala nanométrica, permitindo excelente polimento e manutenção de brilho.
+Frente: O que o Croma representa na avaliação da cor?	Verso: O grau de saturação ou intensidade da cor.
+Frente: Qual instrumental é mais adequado para o polimento final com alto brilho?	Verso: Discos de feltro com pastas diamantadas.
+Frente: No checklist para anteriores, a avaliação das "Formas" é importante para?	Verso: Harmonizar a restauração com a forma individual do dente e da arcada.
+Frente: Qual a principal vantagem da possibilidade de reparo das restaurações de resina composta?	Verso: Prolonga a vida útil da restauração e preserva estrutura dental sadia.
+Frente: No mnemônico F.I.A., o 'A' refere-se a?	Verso: Ângulos e Bordas.
+Frente: Qual componente da resina composta inicia a polimerização com luz azul?	Verso: Fotoiniciador (ex: Canforoquinona).
+Frente: As resinas compostas suprananométricas são caracterizadas por?	Verso: Partículas esféricas monodispersas, otimizando o desempenho estético e o brilho.

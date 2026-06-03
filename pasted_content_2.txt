@@ -1,0 +1,49 @@
+Este resumo em tópicos sintetiza as principais informações apresentadas nos slides das fontes fornecidas, abrangendo desde a composição das resinas até os protocolos finais de acabamento e polimento.
+
+### **1. Fundamentos e Composição das Resinas Compostas**
+*   **Definição:** São biomateriais utilizados em restaurações diretas (no dente) e indiretas (fora da boca), permitindo preparos cavitários conservadores.
+*   **Vantagens:** Técnica simples, baixo custo, durabilidade razoável e possibilidade de reparo.
+*   **Componentes Principais:**
+    *   **Matriz Orgânica:** Composta por monômeros (Bis-GMA, UDMA, TEGDMA) e **fotoiniciadores** (como a Canforoquinona), que iniciam a polimerização ao receber luz.
+    *   **Carga Inorgânica:** Partículas sólidas (sílica, quartzo, vidros de bário/estrôncio) que aumentam a resistência mecânica, reduzem a contração de polimerização e melhoram as propriedades ópticas.
+    *   **Agente de União (Silano):** Une quimicamente as partículas de carga à matriz orgânica.
+
+### **2. Classificação das Resinas**
+*   **Quanto à Viscosidade:**
+    *   **Flow (Baixa):** Alta fluidez, indicada para áreas de difícil acesso, selamento de fóssulas e fissuras.
+    *   **Média e Alta (Convencional):** Maior quantidade de carga, melhores propriedades mecânicas, indicadas para restaurações anteriores e posteriores.
+*   **Quanto ao Tamanho das Partículas:**
+    *   **Microparticuladas:** Excelente polimento e lisura superficial, mas baixa resistência mecânica.
+    *   **Híbridas e Microhíbridas:** Materiais universais que aliam resistência mecânica a um bom acabamento.
+    *   **Nanoparticuladas e Nanohíbridas:** Oferecem altíssimo polimento, manutenção de brilho e excelente resistência.
+    *   **Suprananométricas:** Partículas esféricas monodispersas com excelente desempenho estético e brilho.
+
+### **3. Dimensões da Cor e Sistemas de Opacidade**
+*   **Dimensões da Cor:**
+    *   **Matiz:** É o nome da cor propriamente dita.
+    *   **Croma:** Grau de saturação ou intensidade da cor.
+    *   **Valor:** Refere-se à luminosidade (brilho), variando entre tons de cinza/branco; está relacionado à translucidez e opacidade.
+*   **Sistemas de Opacidade:**
+    *   **Sistema de 2 Opacidades:** Utiliza resinas de Esmalte (menos translúcido) e Dentina (média opacidade).
+    *   **Sistema de 3 Opacidades:** Inclui Esmalte, Dentina e uma resina de **Corpo** (intermediária), que ajuda a reproduzir a naturalidade.
+
+### **4. Acabamento e Polimento**
+*   **Objetivos:** Corrigir a anatomia, remover excessos, reduzir a rugosidade superficial e proporcionar brilho.
+*   **Instrumentais Utilizados:**
+    *   Borrachas abrasivas (ex: Jiffy, Swivel) e espirais.
+    *   Lixas interproximais para áreas de contato.
+    *   Discos de feltro e pastas diamantadas para o brilho final.
+*   **Protocolo para Dentes Posteriores:**
+    1.  Ajuste inicial (anatomia oclusal, contatos e remoção de excessos).
+    2.  Ajuste anatômico e refinamento de cúspides e sulcos.
+    3.  Uso de borrachas abrasivas.
+    4.  Brilho com pasta diamantada.
+*   **Protocolo para Dentes Anteriores:**
+    1.  Acabamento Inicial (ajuste de volume e contorno).
+    2.  Textura e Pré-polimento (criação de macro e microtexturas).
+    3.  Polimento e Brilho.
+
+### **5. Checklist para Restaurações Anteriores**
+*   **Formas:** Avaliar se o dente é quadrado, ovoide ou triangular.
+*   **Inclinações:** Observar as inclinações médio-distais (espelho e sombra) e cérvico-incisais (perfil de emergência).
+*   **Ângulos e Bordas:** Definir a curvatura das ameias incisais e se as bordas são planas ou irregulares.
